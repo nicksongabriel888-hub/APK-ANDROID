@@ -6,7 +6,7 @@ import android.os.Bundle;
 import android.webkit.*;
 
 public class Main extends Activity {
-  static final String SITE = "https://fantasalas.camposcloud.app";
+  static final String SITE = "https://visionautomed.camposcloud.app";
   private WebView web;
   @Override protected void onCreate(Bundle b) {
     super.onCreate(b);
