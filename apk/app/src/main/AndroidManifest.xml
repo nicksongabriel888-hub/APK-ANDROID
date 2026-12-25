@@ -3,7 +3,7 @@
   <uses-permission android:name="android.permission.RECORD_AUDIO"/>
   <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
   <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
-  <application android:label="Automed" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+  <application android:icon="@mipmap/ic_launcher" android:label="Automed" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
     <activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize">
       <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
     </activity>
