@@ -1,0 +1,7 @@
+plugins{id "com.android.application" version "8.5.2"}
+def numero = (System.getenv("VERSAO") ?: "1") as int
+android{namespace "app.automed"; compileSdk 34
+ defaultConfig{applicationId "app.automed"; minSdk 26; targetSdk 34; versionCode 100 + numero; versionName "0.2." + numero}
+ signingConfigs{ fixa{ storeFile file(System.getenv("CHAVE_ARQUIVO") ?: "sem-chave.p12"); storeType "pkcs12"
+   storePassword System.getenv("CHAVE_SENHA"); keyAlias "automed"; keyPassword System.getenv("CHAVE_SENHA") } }
+ buildTypes{ release{ signingConfig signingConfigs.fixa } }}
